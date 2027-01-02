@@ -29,6 +29,13 @@ Infinite love — victorious eternal. 🔥😇🤝😇
 
 ## Licence
 
-- **Written text**, including the curriculum, practices, stories and the `books/` digests: [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/). Free to read and share unchanged, with credit. No commercial use, and no sharing of adapted versions. Full text: [`LICENSE-BOOK`](LICENSE-BOOK).
-- **Commercial rights:** the author, Sherif Samy Botros, keeps all commercial rights, including print, ebook, audio and Amazon KDP editions. Commercial licensing is available on request: info@Rathor.ai.
-- **Code or tools**, if any are added: AG-SML v1.1 ([`LICENSE`](LICENSE)). This repository currently holds text only.
+This repository has two separate licences, depending on the type of material:
+
+| Material | Licence |
+|---|---|
+| **All written text**, including the curriculum, practices, stories, truth, philosophy, nuggets and the `books/` digests | [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/), full text in `LICENSE-BOOK` |
+| **Code and tools only**, if any are added | AG-SML v1.1, in `LICENSE`; subject to the scope notice at the top of that file. This repository currently holds text only. |
+
+Under CC BY-NC-ND 4.0, the written text is free to read and share unchanged, with credit, for non-commercial purposes. No commercial use, and no sharing of adapted versions. AG-SML v1.1 does not apply to the written text, including its permissions to modify, merge or publish and its terms for contributed patches. If the AG-SML text conflicts with the written-text licence, CC BY-NC-ND 4.0 controls for the written text.
+
+The author, Sherif Samy Botros, keeps all commercial rights, including print, ebook, audio and Amazon KDP editions. Commercial licensing is available on request: info@Rathor.ai.

@@ -11,7 +11,7 @@
 
 This book is a **markdown digest** of the TOLC curriculum: gates, practices, philosophy, and nuggets. It follows **Masterism Volume 1** in the PATSAGi book lane. Under CC BY-NC-ND 4.0 (draft), readers may read and share the text unchanged, with credit; commercial use and adapted versions are not allowed. Official retail editions grant personal use of that edition only. Organizations and reprints: info@Rathor.ai.
 
-**Not certified. Not therapy. Not an AGSi warranty. Independent of xAI.**  
+**Not certified. Not therapy. Not an AGSi warranty.**  
 Constellation software (including Powrush) is separate from this curriculum book.
 
 ---

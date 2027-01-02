@@ -1,12 +1,28 @@
-LICENCE SPLIT, approved by Mate on Jan 1, 2027.
+LICENCE SPLIT AND SCOPE NOTICE, approved by Mate on Jan 1, 2027.
 
-- Written text (curriculum, practices, stories, truth, philosophy, nuggets, books/):
+- Written text (all curriculum, practices, stories, truth, philosophy and
+  nuggets, including the books/ digests and all other book text):
   Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
-  (CC BY-NC-ND 4.0). See LICENSE-BOOK.
-- Code or tools, if any are added: AG-SML v1.1, the text below. This repository
-  currently holds text only.
+  (CC BY-NC-ND 4.0) only. See LICENSE-BOOK.
+  Readers may read and share the written text unchanged, with credit, for
+  non-commercial purposes. This public licence does not permit commercial use
+  or sharing of adapted versions of the written text.
+- Code and tools only, if any are added: AG-SML v1.1, the text below.
+  This repository currently holds text only.
 
-The AG-SML v1.1 text below is unchanged.
+PRECEDENCE: This scope notice controls. The AG-SML v1.1 text below applies
+ONLY to code and tools. Its statements that it is the controlling public grant
+for this repository, its definition of the Work, and its references to the
+curriculum, stories, books/ digests or books do not extend AG-SML to any of the
+written text. Its permission to modify, merge and publish applies only to code
+and tools. Section 4 (contributions offered under AG-SML) applies only to
+patches to code and tools; it does not relicense the written text.
+If any part of the AG-SML text below conflicts with this notice or with
+LICENSE-BOOK regarding the written text, this notice and LICENSE-BOOK prevail.
+The author retains the commercial rights in the written text, including print,
+ebook, audio and Amazon KDP editions.
+
+The AG-SML v1.1 text below is reproduced unchanged, for code and tools only.
 
 # Autonomicity Games Sovereign Mercy License (AG-SML) v1.1
 
