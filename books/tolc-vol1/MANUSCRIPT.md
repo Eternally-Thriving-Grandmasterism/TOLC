@@ -102,7 +102,7 @@ Inquiries: info@Rathor.ai
 
 ## License notice
 
-Copyright (c) 2016–2026 Sherif Samy Botros / Autonomicity Games Inc.  
+Copyright (c) 2016–2026 Autonomicity Games Inc.  
 CC BY-NC-ND 4.0 — repository root `LICENSE-BOOK`. Commercial exhibit: Ra-Thor `COMMERCIAL_LICENSE.md`.
 
 THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

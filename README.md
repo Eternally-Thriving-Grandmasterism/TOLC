@@ -38,4 +38,4 @@ This repository has two separate licences, depending on the type of material:
 
 Under CC BY-NC-ND 4.0, the written text is free to read and share unchanged, with credit, for non-commercial purposes. No commercial use, and no sharing of adapted versions. AG-SML v1.1 does not apply to the written text, including its permissions to modify, merge or publish and its terms for contributed patches. If the AG-SML text conflicts with the written-text licence, CC BY-NC-ND 4.0 controls for the written text.
 
-The author, Sherif Samy Botros, keeps all commercial rights, including print, ebook, audio and Amazon KDP editions. Commercial licensing is available on request: info@Rathor.ai.
+Sherif Samy Botros is the author of the TOLC written text. Autonomicity Games Inc. keeps all commercial rights, including print, ebook, audio and Amazon KDP editions. Commercial licensing is available on request: info@Rathor.ai.
