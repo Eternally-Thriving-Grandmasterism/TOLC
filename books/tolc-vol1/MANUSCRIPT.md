@@ -2,16 +2,16 @@
 
 **Digest edition:** `v0.1` · 2026-09-12  
 **Derived from:** [TOLC](https://github.com/Eternally-Thriving-Grandmasterism/TOLC) living curriculum  
-**License:** AG-SML v1.1  
+**License:** CC BY-NC-ND 4.0 for the book text, see [`LICENSE-BOOK`](../../LICENSE-BOOK)  
 **Contact:** info@Rathor.ai
 
 ---
 
 ## Front matter
 
-This book is a **markdown digest** of the TOLC curriculum: gates, practices, philosophy, and nuggets. It follows **Masterism Volume 1** in the PATSAGi book lane. Under AG-SML v1.1, Wanderers may study freely. Official retail editions grant personal use of that edition only. Organizations and reprints: info@Rathor.ai.
+This book is a **markdown digest** of the TOLC curriculum: gates, practices, philosophy, and nuggets. It follows **Masterism Volume 1** in the PATSAGi book lane. Under CC BY-NC-ND 4.0, readers may read and share the text unchanged, with credit; commercial use and adapted versions are not allowed. Official retail editions grant personal use of that edition only. Organizations and reprints: info@Rathor.ai.
 
-**Not certified. Not therapy. Not an AGSi warranty. Independent of xAI.**  
+**Not certified. Not therapy. Not an AGSi warranty.**  
 Constellation software (including Powrush) is separate from this curriculum book.
 
 ---
@@ -102,7 +102,7 @@ Inquiries: info@Rathor.ai
 
 ## License notice
 
-Copyright (c) 2016–2026 Sherif Samy Botros / Autonomicity Games Inc.  
-AG-SML v1.1 — repository root `LICENSE`. Commercial exhibit: Ra-Thor `COMMERCIAL_LICENSE.md`.
+Copyright (c) 2016–2026 Autonomicity Games Inc.  
+CC BY-NC-ND 4.0 — repository root `LICENSE-BOOK`. Commercial exhibit: Ra-Thor `COMMERCIAL_LICENSE.md`.
 
 THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
