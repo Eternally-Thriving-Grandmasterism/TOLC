@@ -27,7 +27,7 @@ Infinite love — victorious eternal. 🔥😇🤝😇
 
 #ESAO #TOLC #Grandmasterism
 
-## Licence (draft, awaiting Mate's yes)
+## Licence
 
 - **Written text**, including the curriculum, practices, stories and the `books/` digests: [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/). Free to read and share unchanged, with credit. No commercial use, and no sharing of adapted versions. Full text: [`LICENSE-BOOK`](LICENSE-BOOK).
 - **Commercial rights:** the author, Sherif Samy Botros, keeps all commercial rights, including print, ebook, audio and Amazon KDP editions. Commercial licensing is available on request: info@Rathor.ai.
